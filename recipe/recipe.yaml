@@ -2,15 +2,15 @@
 schema_version: 1
 
 context:
-  version: 1.4.1
+  version: "1.4.2"
 
 package:
   name: gymnasium-robotics
   version: ${{ version }}
 
 source:
-- url: https://pypi.org/packages/source/g/gymnasium-robotics/gymnasium_robotics-${{ version }}.tar.gz
-  sha256: 911f4732ac5dd8ed93536f5a2fc6fea2ed305287948934c79bd6715763673ea7
+  - url: https://pypi.org/packages/source/g/gymnasium-robotics/gymnasium_robotics-${{ version }}.tar.gz
+    sha256: d11e49bf3d481e9049e97536f74e2e62a88e651bdafee9da1b8258736a226010
 
 build:
   script: ${{ PYTHON }} -m pip install --no-deps --no-build-isolation .
@@ -41,7 +41,7 @@ tests:
       python_version: ${{ python_min }}.*
 
 about:
-  summary: A collection of robotics simulation environments for reinforcement learning 
+  summary: A collection of robotics simulation environments for reinforcement learning
   license: MIT
   license_file: LICENSE
   homepage: https://github.com/Farama-Foundation/Gymnasium-Robotics
